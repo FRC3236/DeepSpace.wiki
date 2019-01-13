@@ -35,8 +35,8 @@ _Now, with that out of the way:_
       * `git remote add origin https://github.com/FRC3236/DeepSpace.git`
       * `git fetch`
       * `git pull --rebase`
-      * `git checkout -t origin/master -b [enter_your_GitHub_username_here]-Local`
-         * **example:** `git checkout -t origin/master -b HexicPyth-Local
+      * `git checkout -t origin/master -b [enter_your_GitHub_username_here]`
+         * **example:** `git checkout -t origin/master -b HexicPyth
 
 7. **copy the code you backed up in _step 0_ to your new branch, the lazy way**
    * Assuming your backup was stored at `C:/Users/user/Desktop/BackupOfDeepSpace`, and your new project directory is `C:/Users/user/Desktop/DeepSpace`:
@@ -49,6 +49,6 @@ _Now, with that out of the way:_
       * `git add ./src`
       * `git commit -m "First commit"`
       * `git push origin [your branch name, see Step 6] -f`
-         * **example:** `git push origin HexicPyth-Local -f`
+         * **example:** `git push origin HexicPyth -f`
 
 ~9.~ Oops, there is no step nine. Just open your new project folder in VS Code, and your project is now configured with git. You can pull the newest changes with `git pull origin master`, and push your changes with the sequence of commands mentioned in **Step 8**. If your changes are tested and working, and you want everybody to have them, then refer to the currently-nonexistent wiki article: _Making and Managing pull requests._
