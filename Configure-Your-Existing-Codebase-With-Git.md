@@ -51,4 +51,4 @@ _Now, with that out of the way:_
       * `git push origin [your branch name, see Step 6] -f`
          * **example:** `git push origin HexicPyth -f`
 
-~9.~ Oops, there is no step nine. Just open your new project folder in VS Code, and your project is now configured with git. You can pull the newest changes with `git pull origin master`, and push your changes with the sequence of commands mentioned in **Step 8**. If your changes are tested and working, and you want everybody to have them, then refer to the currently-nonexistent wiki article: _Making and Managing pull requests._
+~9.~ Oops, there is no step nine. Just open your new project folder in VS Code, and your project is now configured with git. You can pull any newest changes with `git pull origin master`, and push your changes with the sequence of commands mentioned in **Step 8**.
