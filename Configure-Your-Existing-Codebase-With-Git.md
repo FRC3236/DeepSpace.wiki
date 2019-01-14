@@ -50,5 +50,7 @@ _Now, with that out of the way:_
       * `git commit -m "First commit"`
       * `git push origin [your branch name, see Step 6] -f`
          * **example:** `git push origin HexicPyth -f`
-
-~9.~ Oops, there is no step nine. Just open your new project folder in VS Code, and your project is now configured with git. You can pull any newest changes with `git pull origin master`, and push your changes with the sequence of commands mentioned in **Step 8**.
+      * _**If at any point git tells you to `Please tell me who you are`:**_
+         * run `git config --global user.email [your github email]`
+         * run `git config --global user.name [your name]`
+~8.~ Oops, there is no step eight. Just open your new project folder in VS Code, and your project is now configured with git. You can pull any newest changes with `git pull origin master`, and push your changes with the sequence of commands mentioned in **Step 8**.
