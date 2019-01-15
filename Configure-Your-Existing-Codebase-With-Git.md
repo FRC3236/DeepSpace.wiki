@@ -34,7 +34,7 @@ _Now, with that out of the way:_
       * `git init`
       * `git remote add origin https://github.com/FRC3236/DeepSpace.git`
       * `git fetch`
-      * `git pull --rebase`
+      * `git pull origin master --rebase`
       * `git checkout -t origin/master -b [enter_your_GitHub_username_here]`
          * **example:** `git checkout -t origin/master -b HexicPyth
 
