@@ -30,7 +30,7 @@ _Now, with that out of the way:_
       * Windows users will type: `del src`
 
 6. **Initialize and clone your branch of this repository into the working directory**
-   * Open your terminal from **Step 5** and run the following commands
+   * Open your terminal from **Step 4** and run the following commands
       * `git init`
       * `git remote add origin https://github.com/FRC3236/DeepSpace.git`
       * `git fetch`
