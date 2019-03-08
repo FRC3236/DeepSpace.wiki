@@ -40,18 +40,18 @@ _Now, with that out of the way:_
 
 7. **copy the code you backed up in _step 0_ to your new branch, the lazy way**
    * Assuming your backup was stored at `C:/Users/user/Desktop/BackupOfDeepSpace`, and your new project directory is `C:/Users/user/Desktop/DeepSpace`:
-      * Using the terminal from **Step 5** and **Step 6**, execute:
+      * Using the terminal from **Step 4** and **Step 5**, execute:
          * `del src` (again)
          * _DOS-Style Command-Line Utilities/Syntax is/are stupid_, so instead of bothering with them, just use Windows Explorer to copy `C:/Users/user/Desktop/BackupOfDeepSpace/src` to `C:/Users/user/Destop/DeepSpace/src`, thus adding the contents of your old `src` directory to your new `src` directory
 
 8. **Push your code to your new branch, the lazy way**
-   * Using your terminal from step 5, step 6, and step 7, type:
+   * Using your terminal from step 4, step 5, and step 6, type:
       * `git add ./src`
       * `git commit -m "First commit"`
-      * `git push origin [your branch name, see Step 6] -f`
+      * `git push origin [your branch name, see Step 5] -f`
          * **example:** `git push origin HexicPyth -f`
       * _**If at any point git tells you to `Please tell me who you are`:**_
          * run `git config --global user.email [your github email]`
          * run `git config --global user.name [your name]`
 
-~8.~ Oops, there is no step eight. Just open your new project folder in VS Code, and your project is now configured with git. You can pull any newest changes with `git pull origin master`, and push your changes with the sequence of commands mentioned in **Step 7**.
+~8.~ Oops, there is no step eight. Just open your new project folder in VS Code, and your project is now configured with git. You can pull any newest changes with `git pull origin master`, and push your changes with the sequence of commands mentioned in **Step 6**.
