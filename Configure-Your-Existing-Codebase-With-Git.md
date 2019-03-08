@@ -54,4 +54,4 @@ _Now, with that out of the way:_
          * run `git config --global user.email [your github email]`
          * run `git config --global user.name [your name]`
 
-~8.~ Oops, there is no step eight. Just open your new project folder in VS Code, and your project is now configured with git. You can pull any newest changes with `git pull origin master`, and push your changes with the sequence of commands mentioned in **Step 6**.
+~8.~ Oops, there is no step eight. Just open your new project folder in VS Code, and your project is now configured with git. You can pull any newest changes with `git pull origin master`, and push your changes with the sequence of commands mentioned in **Step 7**.
